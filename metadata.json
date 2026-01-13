@@ -1,0 +1,8 @@
+{
+  "name": "Kampli CSE Department - Professional College Portal",
+  "description": "A high-performance, professional React portal for the Computer Science and Engineering Department at Kampli, featuring department resources, faculty directories, and an AI-powered student assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
